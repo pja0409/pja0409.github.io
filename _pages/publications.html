@@ -1,36 +1,13 @@
 ---
-layout: archive
-title: "Publications"
+layout: jian
+title: Publications
+description: Research contributions by Jian Park on visualization code generation,
+  prompt optimization, and culturally aligned language models.
 permalink: /publications/
-author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<header class="page-intro"><p class="eyebrow">Research contributions</p><h1>Publications</h1><p>Work on visualization code generation, prompt optimization, and culturally aligned language models.</p></header>
+<div class="filter-bar" role="group" aria-label="Filter research by topic"><button class="filter-button" data-filter="all" aria-pressed="true">All research</button><button class="filter-button" data-filter="visualization" aria-pressed="false">Visualization</button><button class="filter-button" data-filter="prompts" aria-pressed="false">Prompt optimization</button><button class="filter-button" data-filter="alignment" aria-pressed="false">Cultural alignment</button></div>
+<p class="filter-results" aria-live="polite">3 research contributions</p>
+<div class="publication-list">{% assign papers = site.publications | sort: "order" %}{% for paper in papers %}{% include jian-paper.html paper=paper full=true %}{% endfor %}</div>
+<section class="contact-note"><h2>Let’s connect.</h2><p>For research conversations and professional inquiries, reach me at <a href="mailto:jianpark0707@gmail.com">jianpark0707@gmail.com</a>.</p></section>

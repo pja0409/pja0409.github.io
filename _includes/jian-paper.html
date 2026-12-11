@@ -1,0 +1,10 @@
+<article class="paper" id="{{ include.paper.slug }}" data-category="{{ include.paper.category }}">
+  <div class="paper-art"><img src="{{ include.paper.image | prepend: '/assets/jian/' | relative_url }}" alt="{{ include.paper.image_alt }}" width="220" height="200"></div>
+  <div class="paper-copy"><div class="paper-kicker">{{ include.paper.topic }}</div>
+    <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title }}</a></h3>
+    <p class="paper-role"><strong>Jian Park</strong> · {{ include.paper.role }}<br>{{ include.paper.venue }}</p>
+    {% if include.full %}<p class="paper-summary">{{ include.paper.summary }}</p>{% endif %}
+    <div class="paper-links"><a href="{{ include.paper.paperurl }}" target="_blank" rel="noopener noreferrer">Paper</a><a href="{{ include.paper.pdfurl }}" target="_blank" rel="noopener noreferrer">PDF</a><a href="{{ include.paper.url | relative_url }}">Details</a></div>
+    {% if include.full %}<details class="paper-details"><summary>Research overview</summary><p>{{ include.paper.detail }}</p></details>{% endif %}
+  </div>
+</article>

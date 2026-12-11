@@ -1,0 +1,36 @@
+---
+layout: jian
+title: About
+description: Jian Park — Fudan University management undergraduate with experience
+  in AI research, data analysis, and entrepreneurship.
+permalink: /
+redirect_from:
+- /about/
+- /about.html
+---
+
+<section class="hero" aria-labelledby="intro-title">
+  <div class="hero-topline"><p class="eyebrow">Research · Data · Entrepreneurship</p><span class="place-label">Shanghai / Seoul</span></div>
+  <h1 id="intro-title">Hello, I’m Jian.</h1>
+  <p class="hero-role">A curious mind at the intersection of management and AI.</p>
+  <div class="intro-copy">
+    <p>I’m <strong>Jian Park</strong>, a management undergraduate at <strong>Fudan University</strong>. My experience brings together AI entrepreneurship, data analysis, and applied research.</p>
+    <p>My research contributions explore how language models can generate visualizations, improve prompts, and reason with cultural context. Previously, I co-founded SumOnesLink, building AI-powered image search and recommendation systems.</p>
+  </div>
+  <div class="hero-actions"><a class="button" href="{{ '/publications/' | relative_url }}">Explore my research</a><a class="button secondary" href="{{ '/cv/' | relative_url }}"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5Z"/><path d="M14 2v6h5M8 13h8M8 17h6"/></svg>View CV</a></div>
+</section>
+<div class="interests"><span>Research interests</span><div class="tag-list"><span class="tag">Large language models</span><span class="tag">Multi-agent systems</span><span class="tag">Data visualization</span></div></div>
+<section aria-labelledby="selected-research">
+  <div class="section-heading"><h2 id="selected-research">Selected research <span class="count">3 papers</span></h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
+  {% assign papers = site.publications | sort: "order" %}{% for paper in papers %}{% include jian-paper.html paper=paper %}{% endfor %}
+</section>
+<section class="section" aria-labelledby="education-heading"><div class="section-heading"><h2 id="education-heading">Education</h2><a href="{{ '/cv/' | relative_url }}#education">Full background</a></div><article class="education-item">
+      <div class="entry-top"><h3>Fudan University</h3><span class="entry-date">Sep 2025 – Present</span></div>
+      <p class="entry-subtitle">Bachelor of Management</p>
+      <p class="entry-note">School of Management <span aria-hidden="true">·</span> Shanghai, China</p>
+    </article><article class="education-item">
+      <div class="entry-top"><h3>Peking University</h3><span class="entry-date">2018 – 2023</span></div>
+      <p class="entry-subtitle">Undergraduate studies in Earth and Space Sciences</p>
+      <p class="entry-note">Withdrew in July 2023 after completing coursework <span aria-hidden="true">·</span> Beijing, China</p>
+    </article></section>
+<section class="contact-note"><h2>Let’s connect.</h2><p>For research conversations and professional inquiries, reach me at <a href="mailto:jianpark0707@gmail.com">jianpark0707@gmail.com</a>.</p></section>

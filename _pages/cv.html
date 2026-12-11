@@ -1,0 +1,39 @@
+---
+layout: jian
+title: Curriculum Vitae
+description: Education, research contributions, professional experience, projects,
+  awards, and certifications of Jian Park.
+permalink: /cv/
+---
+
+<header class="page-intro"><p class="eyebrow">Curriculum vitae</p><h1 class="cv-title">Jian Park</h1><p class="cv-meta">Shanghai, China / Seoul, South Korea<br><a href="mailto:jianpark0707@gmail.com">jianpark0707@gmail.com</a></p><div class="cv-toolbar"><button class="button" data-print><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V2h12v6M6 17H3V8h18v9h-3M6 14h12v8H6Z"/><path d="M17 11h1"/></svg>Print / save PDF</button><a class="button secondary" href="{{ '/files/jian-park-resume.png' | relative_url }}" download="Jian-Park-Resume.png"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v4h16v-4"/></svg>Original résumé</a></div></header>
+<section class="cv-section" id="education"><h2>Education</h2><article class="education-item">
+      <div class="entry-top"><h3>Fudan University</h3><span class="entry-date">Sep 2025 – Present</span></div>
+      <p class="entry-subtitle">Bachelor of Management</p>
+      <p class="entry-note">School of Management <span aria-hidden="true">·</span> Shanghai, China</p>
+    </article><article class="education-item">
+      <div class="entry-top"><h3>Peking University</h3><span class="entry-date">2018 – 2023</span></div>
+      <p class="entry-subtitle">Undergraduate studies in Earth and Space Sciences</p>
+      <p class="entry-note">Withdrew in July 2023 after completing coursework <span aria-hidden="true">·</span> Beijing, China</p><ul class="entry-details"><li>Received a Certificate of Honor for Exemplary Student.</li><li>Academic leave for military service, Oct 2019 – May 2021.</li><li>Voluntarily withdrew in July 2023; degree not awarded.</li></ul>
+    </article></section>
+<section class="cv-section"><h2>Research contributions</h2>{% assign papers = site.publications | sort: "order" %}{% for paper in papers %}<article class="cv-paper"><h3><a href="{{ paper.paperurl }}">{{ paper.title }}</a></h3><p>Jian Park · {{ paper.role }} · {{ paper.venue }}</p></article>{% endfor %}</section>
+<section class="cv-section"><h2>Experience</h2><article class="experience-entry">
+      <div class="entry-top"><h2>Co-Founder</h2><span class="entry-date">Jul 2022 – Jul 2023</span></div>
+      <p class="entry-subtitle">SumOnesLink <span aria-hidden="true">·</span> Beijing, China</p>
+      <p class="focus">AI entrepreneurship · Image search &amp; retrieval</p>
+      <ul class="entry-details"><li>Designed a deep learning pipeline for intelligent image search and retrieval.</li><li>Integrated metadata-driven recommendations to improve user interaction accuracy.</li><li>Planned and implemented a scalable AI platform for image-based content.</li><li>Filed a patent for a deep learning-based visual recommendation system.</li></ul>
+    </article><article class="experience-entry">
+      <div class="entry-top"><h2>Research Assistant</h2><span class="entry-date">Apr 2022 – Jun 2022</span></div>
+      <p class="entry-subtitle">Korean Innovation Center (KIC) <span aria-hidden="true">·</span> Beijing, China</p>
+      <p class="focus">Ministry of Science and ICT · Startup research</p>
+      <ul class="entry-details"><li>Conducted market analysis using startup datasets and economic trend evaluation.</li><li>Analyzed program outcomes using Python-based exploratory data analysis.</li><li>Assisted data-driven research to support early-stage startup decision-making.</li><li>Organized innovation events and synthesized feedback for program improvement.</li></ul>
+    </article><article class="experience-entry">
+      <div class="entry-top"><h2>Data Intern</h2><span class="entry-date">May 2021 – Jul 2021</span></div>
+      <p class="entry-subtitle">Magic Holdings <span aria-hidden="true">·</span> Busan, South Korea</p>
+      <p class="focus">Data analysis · Business operations</p>
+      <ul class="entry-details"><li>Supported data-driven analysis of financial records and business operations during accounting workflows.</li><li>Learned foundational practices of structured data processing and corporate reporting.</li><li>Assisted in digitizing ledger entries and preparing monthly financial summaries for internal review.</li></ul>
+    </article></section>
+<section class="cv-section"><h2>Personal projects</h2><article class="education-item"><div class="entry-top"><h3>Data Science Salaries Analysis</h3><span class="entry-date">Jul 2025</span></div><p class="entry-subtitle">Personal project using a Kaggle dataset</p><ul class="entry-details"><li>Performed exploratory data analysis using pandas, matplotlib, and seaborn to examine salary distributions and career attributes.</li><li>Investigated experience level, employment type, and remote work ratio using statistical grouping and visualization.</li></ul><p class="entry-note"><a href="{{ '/projects/' | relative_url }}">Project overview</a></p></article></section>
+<section class="cv-section"><h2>Awards &amp; recognition</h2><ul class="plain-list"><li><div><strong>3rd Place, DB-SNU Global Startup Challenge</strong></div><time>Jul 2022</time></li><li><div><strong>Excellence Prize, KIC Startup Competition</strong><small>Beijing, China</small></div><time>Mar 2022</time></li></ul></section>
+<section class="cv-section"><h2>Patent application</h2><div class="patent"><p class="eyebrow">Patent application filed</p><h3>System for Uploading and Downloading Graphic Materials Based on AI and Deep Learning</h3><p>Sep 2022</p></div></section>
+<section class="cv-section"><h2>Certifications &amp; coursework</h2><ul class="plain-list"><li><div><strong>SQL Developer Certificate</strong></div><time>Dec 2022</time></li><li><div><strong>Deep Learning Beginner Certificate</strong><small>MetaCode</small></div><time>Oct 2022</time></li><li><div><strong>Machine Learning Beginner Certificate</strong><small>MetaCode</small></div><time>Sep 2022</time></li><li><div><strong>ISTQB-CTFL Foundation Level</strong><small>Course completed</small></div><time></time></li></ul></section>
