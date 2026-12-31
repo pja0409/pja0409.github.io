@@ -3,19 +3,22 @@ site_theme: mint
 title: Jian Park
 title_separator: '-'
 name: Jian Park
-description: Management undergraduate at Fudan University exploring AI research, data
-  science, and entrepreneurship.
+description: Information Management and Information Systems undergraduate at Fudan
+  University, focusing on business AI applications and AI systems development.
 url: https://pja0409.github.io
 baseurl: ''
 repository: pja0409/pja0409.github.io
 author:
   name: Jian Park
-  avatar: jian-monogram.svg
-  bio: Management undergraduate<br>Exploring AI, data &amp; entrepreneurship
+  avatar: jian-park.jpg
+  bio: Information systems undergraduate<br>Business AI &amp; system development
   location: Shanghai, China / Seoul, South Korea
   employer: Fudan University
   email: jianpark0707@gmail.com
   github: pja0409
+  school: School of Management
+  major: Information Management and Information Systems
+  focus: Business AI Applications & AI Systems Development
 publication_category:
   conferences:
     title: Conference Papers

@@ -1,8 +1,8 @@
 ---
 layout: jian
 title: Projects
-description: Product concepts and data analysis projects by Jian Park, including Yeon, a Saju-based matchmaking concept, and a data science salaries analysis.
+description: Website development and data analysis projects by Jian Park, including a Saju information website and a data science salaries analysis.
 permalink: /projects/
 ---
-<header class="page-intro"><p class="eyebrow">Ideas into practice</p><h1>Projects</h1><p>Explorations in product thinking, cultural context, and data-driven questions.</p></header>
+<header class="page-intro"><p class="eyebrow">Ideas into practice</p><h1>Projects</h1><p>Projects in web development, information presentation, and data analysis.</p></header>
 <div class="project-grid">{% for project in site.data.projects %}<article class="project-card"><a class="project-visual" href="{{ project.url | relative_url }}" aria-label="View {{ project.title | escape }}">{% include project-cover.html project=project %}</a><div class="project-card-copy"><p class="project-stage">{{ project.stage }}</p><h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2><p class="project-subtitle">{{ project.subtitle }}</p><p>{{ project.summary }}</p><div class="tag-list">{% for tag in project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div><div class="project-card-links"><a href="{{ project.url | relative_url }}">View project</a>{% if project.id == 'yeon' %}<span>Video coming soon</span>{% endif %}</div></div></article>{% endfor %}</div>

@@ -15,6 +15,8 @@ Website: https://pja0409.github.io
 - `_publications/*.html`: paper titles, authorship roles, venues, links, and summaries. The home and publications pages read this collection automatically. Individual contributions and original figure credits are stored here.
 - `assets/jian/style.css` and `assets/jian/site.js`: custom design and interactions.
 - `files/jian-park-resume.png`: original résumé supplied by Jian Park.
+- `images/jian-park.jpg`: profile and Experience portrait.
+- `_config.yml` → `author.major` and `author.focus`: academic direction shown below School of Management.
 
 All visitor-facing content is in English. Paper roles follow the owner’s explicitly confirmed wording: **Co-author**, **Co-author**, and **Third author**. See `CONTENT-NOTES.md` for source details.
 
@@ -39,6 +41,6 @@ Based on the Academic Pages / Minimal Mistakes theme. Original theme files and t
 
 ## Project imagery and video
 
-Project cards are configured in `_data/projects.yml`. Set `image` to a site-relative screenshot path to replace a text cover. For Yeon, upload a video file and set `video_url` to its site-relative path; optionally set `video_poster` to a still image. The detail page automatically replaces “Video coming soon” with a native video player.
+Project cards are configured in `_data/projects.yml`. Typographic project covers are intentional. An optional image can be added using a site-relative path in `image`. For Yeon, upload a video file and set `video_url` to its site-relative path; optionally set `video_poster` to a still image. The detail page automatically replaces “Video coming soon” with a native video player.
 
 CV uploads stay in the visitor's browser. They do not publish files or change the site's default résumé. To replace the default public résumé, update the file link in `_pages/cv.html` and commit the new file.

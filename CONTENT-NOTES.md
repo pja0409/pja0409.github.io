@@ -24,9 +24,9 @@ Paper destinations remain the Springer chapter, the requested MA-SAPO arXiv v1, 
 
 ## Projects and portrait
 
-Yeon (緣), a Saju-inspired matchmaking concept, is grounded in the owner's previous “사주 매칭 앱 기획” chat. It is described as a concept prototype, with a future video slot. No video is embedded until supplied. Project covers are explicitly typographic placeholders pending original interface screenshots and an analysis chart; no fabricated chart or app screenshot is presented.
+Yeon (緣) is described according to the owner’s clarification as a website introducing and explaining Saju. A walkthrough video is being edited and will be embedded when supplied. The project makes no claim to include matchmaking results. Project covers are intentional typographic designs; screenshots and representative charts are not required or presented as forthcoming.
 
-The portrait on the Experience page is the original image supplied by the owner, displayed with CSS sizing.
+The profile portrait and Experience portrait use the same original image supplied by the owner, displayed with CSS sizing. The major and focus wording comes from the owner’s supplied 信息管理与信息系统（商业AI应用，AI系统开发), translated as Information Management and Information Systems, with a focus on Business AI Applications & AI Systems Development.
 
 ## CV behavior
 
