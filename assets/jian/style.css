@@ -182,7 +182,7 @@ p{margin:0 0 18px}
 .contribution{margin:15px 0 18px;padding:14px 17px;border-left:2px solid #92b7a5;background:#f7faf8}
 .contribution h4{font-size:14px;line-height:1.6;font-weight:600;margin:0 0 6px}
 .contribution h4 span{display:block;font-size:13px;font-weight:450;color:var(--muted)}
-.contribution p{font-size:15px;line-height:1.8;margin:0;color:#50665e}
+.contribution p{font-size:16px;line-height:1.8;margin:0;color:#50665e}
 .contribution-detail{margin:28px 0}
 .contribution-detail h2{font-size:28px;margin:0 0 12px}
 .contribution-detail .contribution-focus{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:7px}
