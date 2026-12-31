@@ -1,0 +1,33 @@
+- id: yeon
+  title: Yeon (緣)
+  subtitle: Saju-based matchmaking concept
+  summary: A matchmaking product concept exploring Saju-inspired compatibility through
+    birth-information input, compatibility analysis, and a clear matching experience.
+  stage: Concept prototype
+  tags:
+  - Product concept
+  - Interface design
+  - Saju
+  url: /project/yeon/
+  image: ''
+  image_alt: Yeon app interface preview
+  cover_title: Yeon
+  cover_subtitle: A connection, thoughtfully considered.
+  video_url: ''
+  video_poster: ''
+- id: salaries
+  title: Data Science Salaries
+  subtitle: Patterns behind compensation
+  summary: An exploratory analysis of how experience level, employment type, and remote
+    work relate to salary distributions in a Kaggle dataset.
+  stage: Personal project · July 2025
+  tags:
+  - Python
+  - pandas
+  - matplotlib
+  - seaborn
+  url: /project/data-science-salaries/
+  image: ''
+  image_alt: Data Science Salaries analysis preview
+  cover_title: Data & decisions
+  cover_subtitle: Experience. Employment. Remote work.

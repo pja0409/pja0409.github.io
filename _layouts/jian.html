@@ -42,8 +42,8 @@
   </div>
   <footer class="site-footer">
     <span>© {{ site.time | date: "%Y" }} {{ site.name | escape }} <span aria-hidden="true">·</span> <a href="https://github.com/academicpages/academicpages.github.io">Academic Pages</a></span>
-    <div class="footer-links"><a href="mailto:jianpark0707@gmail.com">Email</a><a href="{{ '/cv/' | relative_url }}">CV</a><span>Updated December 2026</span></div>
+    <div class="footer-links"><a href="mailto:jianpark0707@gmail.com">Email</a><a href="{{ '/cv/' | relative_url }}">CV</a><span>Updated {{ site.time | date: "%B %Y" }}</span></div>
   </footer>
-  <noscript><style>.menu-toggle,.filter-bar,.filter-results,[data-print]{display:none}@media(max-width:760px){.navigation{display:flex}}</style></noscript>
+  <noscript><style>.menu-toggle,.filter-bar,.filter-results{display:none}@media(max-width:760px){.navigation{display:flex}}</style></noscript>
 </body>
 </html>

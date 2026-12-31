@@ -1,16 +1,8 @@
 ---
 layout: jian
 title: Projects
-description: Jian Park’s exploratory data analysis project using the Data Science
-  Salaries dataset.
+description: Product concepts and data analysis projects by Jian Park, including Yeon, a Saju-based matchmaking concept, and a data science salaries analysis.
 permalink: /projects/
 ---
-
-<header class="page-intro"><p class="eyebrow">Learning through practice</p><h1>Projects</h1><p>Exploring questions with data, statistical analysis, and visualization.</p></header>
-<article aria-labelledby="project-title">
-  <div class="project-lead"><div><p class="eyebrow">Personal project · Kaggle dataset</p><h2 id="project-title">Understanding data science salaries</h2><p>An exploratory analysis of the Data Science Salaries dataset, investigating how career attributes relate to salary distributions.</p><p class="project-date">July 2025</p></div><img src="{{ '/assets/jian/project.svg' | relative_url }}" alt="Illustration of a structured data table" width="300" height="270"></div>
-  <section class="section"><div class="section-heading"><h2>Questions explored</h2></div><ul class="question-list"><li>How do salary distributions vary across experience levels?</li><li>How does employment type relate to compensation?</li><li>What patterns emerge when comparing remote work ratios?</li></ul></section>
-  <section class="section"><div class="section-heading"><h2>Approach</h2></div><div class="method-grid"><div class="method"><h3>Explore the data</h3><p>Used exploratory data analysis to examine salary distributions and career attributes.</p></div><div class="method"><h3>Compare groups</h3><p>Applied statistical grouping by experience level, employment type, and remote work ratio.</p></div><div class="method"><h3>Visualize patterns</h3><p>Used visual comparisons to investigate relationships between career attributes and salary.</p></div></div></section>
-  <section class="section technical-notes"><h3>Tools &amp; methods</h3><p>Python for analysis, pandas for data exploration and grouping, and matplotlib and seaborn for visualization.</p><div class="tag-list"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">matplotlib</span><span class="tag">seaborn</span><span class="tag">Exploratory data analysis</span></div></section>
-</article>
-<section class="contact-note"><h2>Let’s connect.</h2><p>For research conversations and professional inquiries, reach me at <a href="mailto:jianpark0707@gmail.com">jianpark0707@gmail.com</a>.</p></section>
+<header class="page-intro"><p class="eyebrow">Ideas into practice</p><h1>Projects</h1><p>Explorations in product thinking, cultural context, and data-driven questions.</p></header>
+<div class="project-grid">{% for project in site.data.projects %}<article class="project-card"><a class="project-visual" href="{{ project.url | relative_url }}" aria-label="View {{ project.title | escape }}">{% include project-cover.html project=project %}</a><div class="project-card-copy"><p class="project-stage">{{ project.stage }}</p><h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2><p class="project-subtitle">{{ project.subtitle }}</p><p>{{ project.summary }}</p><div class="tag-list">{% for tag in project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div><div class="project-card-links"><a href="{{ project.url | relative_url }}">View project</a>{% if project.id == 'yeon' %}<span>Video coming soon</span>{% endif %}</div></div></article>{% endfor %}</div>
